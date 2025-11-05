@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-## I am Sabian Muhammad also known as The Uberhuman. I am an oral deaf - I Can't hear but can speak very well, so well that I've made a side career as a public speaker. I am a developer in learning with an interest in creating code that will benefit deaf communities of today and the future.
+## I am known as The Uberhuman. I am an oral deaf - I Can't hear but can speak very well, so well that I've made a side career as a public speaker. I am a developer in learning with an interest in creating code that will benefit deaf communities of today and the future.
 
 😄 Pronouns: He/Him
 
@@ -9,7 +9,7 @@
 🤔 I’m looking for help with improving my algebraic aptitude and strengthening my coding skills on python.
 
 
-📫 How to reach me: mrsabian.m@gmail.com
+📫 How to reach me: 
 
 
 
