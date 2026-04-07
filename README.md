@@ -1,12 +1,10 @@
 ### Hi there 👋
 
-## I am known as The Uberhuman. I am an oral deaf - I Can't hear but can speak very well, so well that I've made a side career as a public speaker. I am a developer in learning with an interest in creating code that will benefit deaf communities of today and the future.
+## I am known as The Uberhuman. I am an oral deaf - I Can't hear but can speak very well, so well that I've made a side career as a public speaker. 
 
-😄 Pronouns: He/Him
+## I am currently developing Deaf Hands Technologies (mostly vibecode for now) to create a sustainable communications layer for deaf communities with AI and VR for mobile and other digital applications.
 
-🌱 I’m currently learning Data Science with CoGrammar and HyperionDev through their 16 week skills bootcamp. This includes learning python, data analysis and statistics. I'd like to get into machine learning however, my mathematical skills are lacking at the moment. So let's see where I am in 14 weeks' time.
-
-🤔 I’m looking for help with improving my algebraic aptitude and strengthening my coding skills on python.
+Pronouns: He/Him
 
 
 📫 How to reach me: 
